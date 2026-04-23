@@ -1,0 +1,49 @@
+.navbar {
+  background-color: #1B2631;
+  padding-left: 40px;
+  padding-right: 40px;
+}
+
+.navbar-brand {
+  color: white !important;
+  font-weight: bold;
+  font-size: 22px;
+  text-decoration: none;
+}
+
+.nav-link {
+  color: #A5C8D6 !important;
+  font-size: 1.05rem;
+}
+
+.nav-link:hover {
+  color: white !important;
+}
+
+.dropdown {
+  position: relative;
+}
+
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  background-color: #1B2631;
+  border: none;
+  right: 0;
+  left: auto;
+  min-width: 150px;
+}
+
+.dropdown:hover .dropdown-menu {
+  display: block;
+}
+
+.dropdown-item {
+  color: #A5C8D6;
+  font-size: 1rem;
+}
+
+.dropdown-item:hover {
+  background-color: #1B2631;
+  color: white;
+}
